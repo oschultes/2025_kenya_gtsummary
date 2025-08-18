@@ -11,3 +11,12 @@ This practical, hands-on guide to gtsummary was developed for the 2025 EFGH Data
 <li> Summarizing the results of regression models into tables using tbl_uvregression and tbl_regression</li> <br>
 <li> Programmatically creating complex tables using iteration, stacking and merging</li> <br>
 <li> Formatting and exporting tables</li> </ul> <br>
+
+<h2> Installation instructions </h2>
+<ol> <li> Install R and RStudio </li> <br>
+<li> Install the usethis package by typing install.packages("usethis") into the R console </li> <br>
+<li> Load the usethis package by typing library(usethis) into the R console </li> <br>
+<li> Download the RProject by typing usethis::load_course("oschultes/2025_kenya_gtsummary") into the R console </li> <br>
+  <ol> <li> Select the affirmative option if you want the folder to be downloaded to the default location, or change the location per the instructions </li> <br>
+    <li> Select the affirmative option if you want to delete the zip folder (recommended) </li> </ol> <br>
+<li> The tutorial presentation and accompanying R script and data should now be downloaded locally to your computer </li> </ol> 
